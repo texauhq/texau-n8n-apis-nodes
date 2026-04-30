@@ -1,5 +1,5 @@
 {
-    "name":  "n8n-nodes-texau-v3-api",
+    "name":  "n8n-nodes-texau-api",
     "version":  "0.1.0",
     "description":  "TexAu API",
     "license":  "MIT",
