@@ -1,0 +1,13 @@
+{
+	"node": "n8n-nodes-texau-v3-api.texAuEmailVerificationInquiry",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Automation", "Data"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://texau.com"
+			}
+		]
+	}
+}
