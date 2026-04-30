@@ -1,6 +1,6 @@
 {
     "name": "n8n-nodes-texau-v3-api",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "TexAu API",
     "license": "MIT",
     "homepage": "https://texau.com",
