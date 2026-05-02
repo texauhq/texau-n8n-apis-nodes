@@ -1,9 +1,9 @@
 {
     "name": "n8n-nodes-texau-v3-api",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "description": "TexAu API",
     "publishConfig": {
-    "access": "public"
+        "access": "public"
     },
     "license": "MIT",
     "homepage": "https://texau.com",
