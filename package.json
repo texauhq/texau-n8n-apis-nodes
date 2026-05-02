@@ -1,90 +1,93 @@
 {
-    "name":  "n8n-nodes-texau-v3-api",
-    "version":  "0.1.0",
-    "description":  "TexAu API",
-    "license":  "MIT",
-    "homepage":  "https://texau.com",
-    "keywords":  [
-                     "n8n-community-node-package",
-                     "texau",
-                     "automation",
-                     "api"
-                 ],
-    "author":  {
-                   "name":  "Vikesh Tiwari",
-                   "email":  "support@texau.com"
-               },
-    "repository":  {
-                       "type":  "git",
-                       "url":  "https://github.com/texauhq/texau-n8n-apis-nodes"
-                   },
-    "scripts":  {
-                    "build":  "npm exec -- tsc \u0026\u0026 node scripts/copy-static.mjs",
-                    "build:watch":  "tsc --watch",
-                    "dev":  "n8n-node dev",
-                    "lint":  "npm exec -- eslint credentials nodes --ext .ts",
-                    "lint:fix":  "npm exec -- eslint credentials nodes --ext .ts --fix",
-                    "release":  "n8n-node release",
-                    "prepublishOnly":  "n8n-node prerelease"
-                },
-    "files":  [
-                  "dist"
-              ],
-    "n8n":  {
-                "n8nNodesApiVersion":  1,
-                "strict":  true,
-                "credentials":  [
-                                    "dist/credentials/TexAuApi.credentials.js"
-                                ],
-                "nodes":  [
-                              "dist/nodes/TexAuGetHealth/TexAuGetHealth.node.js",
-                              "dist/nodes/TexAuGetUsage/TexAuGetUsage.node.js",
-                              "dist/nodes/TexAuGetMyEndpoints/TexAuGetMyEndpoints.node.js",
-                              "dist/nodes/TexAuEnrichProfile/TexAuEnrichProfile.node.js",
-                              "dist/nodes/TexAuEnrichCompany/TexAuEnrichCompany.node.js",
-                              "dist/nodes/TexAuEnrichProfilesBulk/TexAuEnrichProfilesBulk.node.js",
-                              "dist/nodes/TexAuEnrichCompaniesBulk/TexAuEnrichCompaniesBulk.node.js",
-                              "dist/nodes/TexAuPeopleSearch/TexAuPeopleSearch.node.js",
-                              "dist/nodes/TexAuPostKeywordSearch/TexAuPostKeywordSearch.node.js",
-                              "dist/nodes/TexAuLinkedInProfileSearch/TexAuLinkedInProfileSearch.node.js",
-                              "dist/nodes/TexAuSearchBing/TexAuSearchBing.node.js",
-                              "dist/nodes/TexAuSearchGoogleTrends/TexAuSearchGoogleTrends.node.js",
-                              "dist/nodes/TexAuPostDetails/TexAuPostDetails.node.js",
-                              "dist/nodes/TexAuProfileActivities/TexAuProfileActivities.node.js",
-                              "dist/nodes/TexAuLinkedInGeoIdSearch/TexAuLinkedInGeoIdSearch.node.js",
-                              "dist/nodes/TexAuLinkedInAdSearch/TexAuLinkedInAdSearch.node.js",
-                              "dist/nodes/TexAuLinkedInAdDetails/TexAuLinkedInAdDetails.node.js",
-                              "dist/nodes/TexAuLinkedInLeadSearch/TexAuLinkedInLeadSearch.node.js",
-                              "dist/nodes/TexAuLinkedInReferenceData/TexAuLinkedInReferenceData.node.js",
-                              "dist/nodes/TexAuEmailFinding/TexAuEmailFinding.node.js",
-                              "dist/nodes/TexAuEmailFindingInquiry/TexAuEmailFindingInquiry.node.js",
-                              "dist/nodes/TexAuEmailVerification/TexAuEmailVerification.node.js",
-                              "dist/nodes/TexAuEmailVerificationInquiry/TexAuEmailVerificationInquiry.node.js",
-                              "dist/nodes/TexAuWebMetaTags/TexAuWebMetaTags.node.js",
-                              "dist/nodes/TexAuWebJsonLd/TexAuWebJsonLd.node.js",
-                              "dist/nodes/TexAuWebPixels/TexAuWebPixels.node.js",
-                              "dist/nodes/TexAuWebScrape/TexAuWebScrape.node.js",
-                              "dist/nodes/TexAuWebSocialLinks/TexAuWebSocialLinks.node.js",
-                              "dist/nodes/TexAuWebTechStack/TexAuWebTechStack.node.js",
-                              "dist/nodes/TexAuWebEmails/TexAuWebEmails.node.js",
-                              "dist/nodes/TexAuWebSitemap/TexAuWebSitemap.node.js",
-                              "dist/nodes/TexAuWebsiteIntelligence/TexAuWebsiteIntelligence.node.js",
-                              "dist/nodes/TexAuDirectoryYellowpages/TexAuDirectoryYellowpages.node.js",
-                              "dist/nodes/TexAuYouTubeSearch/TexAuYouTubeSearch.node.js",
-                              "dist/nodes/TexAuYouTubeVideo/TexAuYouTubeVideo.node.js",
-                              "dist/nodes/TexAuYouTubeChannel/TexAuYouTubeChannel.node.js",
-                              "dist/nodes/TexAuYouTubeChannelVideos/TexAuYouTubeChannelVideos.node.js",
-                              "dist/nodes/TexAuSlackChannelMembers/TexAuSlackChannelMembers.node.js"
-                          ]
-            },
-    "devDependencies":  {
-                            "@n8n/node-cli":  "*",
-                            "eslint":  "9.39.4",
-                            "prettier":  "3.8.3",
-                            "release-it":  "20.0.1",
-                            "typescript":  "5.9.3"
-                        },
-    "peerDependencies":  {
-                             "n8n-workflow":  "*"
-                         }
+    "name": "n8n-nodes-texau-v3-api",
+    "version": "0.1.2",
+    "description": "TexAu API",
+    "publishConfig": {
+    "access": "public"
+    },
+    "license": "MIT",
+    "homepage": "https://texau.com",
+    "keywords": [
+        "n8n-community-node-package",
+        "texau",
+        "automation",
+        "api"
+    ],
+    "author": {
+        "name": "Vikesh Tiwari",
+        "email": "support@texau.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/texauhq/texau-n8n-apis-nodes"
+    },
+    "scripts": {
+        "build": "npm exec -- tsc && node scripts/copy-static.mjs",
+        "build:watch": "tsc --watch",
+        "dev": "n8n-node dev",
+        "lint": "npm exec -- eslint credentials nodes --ext .ts",
+        "lint:fix": "npm exec -- eslint credentials nodes --ext .ts --fix",
+        "release": "n8n-node release",
+        "prepublishOnly": "n8n-node prerelease"
+    },
+    "files": [
+        "dist"
+    ],
+    "n8n": {
+        "n8nNodesApiVersion": 1,
+        "strict": true,
+        "credentials": [
+            "dist/credentials/TexAuApi.credentials.js"
+        ],
+        "nodes": [
+            "dist/nodes/TexAuGetHealth/TexAuGetHealth.node.js",
+            "dist/nodes/TexAuGetUsage/TexAuGetUsage.node.js",
+            "dist/nodes/TexAuGetMyEndpoints/TexAuGetMyEndpoints.node.js",
+            "dist/nodes/TexAuEnrichProfile/TexAuEnrichProfile.node.js",
+            "dist/nodes/TexAuEnrichCompany/TexAuEnrichCompany.node.js",
+            "dist/nodes/TexAuEnrichProfilesBulk/TexAuEnrichProfilesBulk.node.js",
+            "dist/nodes/TexAuEnrichCompaniesBulk/TexAuEnrichCompaniesBulk.node.js",
+            "dist/nodes/TexAuPeopleSearch/TexAuPeopleSearch.node.js",
+            "dist/nodes/TexAuPostKeywordSearch/TexAuPostKeywordSearch.node.js",
+            "dist/nodes/TexAuLinkedInProfileSearch/TexAuLinkedInProfileSearch.node.js",
+            "dist/nodes/TexAuSearchBing/TexAuSearchBing.node.js",
+            "dist/nodes/TexAuSearchGoogleTrends/TexAuSearchGoogleTrends.node.js",
+            "dist/nodes/TexAuPostDetails/TexAuPostDetails.node.js",
+            "dist/nodes/TexAuProfileActivities/TexAuProfileActivities.node.js",
+            "dist/nodes/TexAuLinkedInGeoIdSearch/TexAuLinkedInGeoIdSearch.node.js",
+            "dist/nodes/TexAuLinkedInAdSearch/TexAuLinkedInAdSearch.node.js",
+            "dist/nodes/TexAuLinkedInAdDetails/TexAuLinkedInAdDetails.node.js",
+            "dist/nodes/TexAuLinkedInLeadSearch/TexAuLinkedInLeadSearch.node.js",
+            "dist/nodes/TexAuLinkedInReferenceData/TexAuLinkedInReferenceData.node.js",
+            "dist/nodes/TexAuEmailFinding/TexAuEmailFinding.node.js",
+            "dist/nodes/TexAuEmailFindingInquiry/TexAuEmailFindingInquiry.node.js",
+            "dist/nodes/TexAuEmailVerification/TexAuEmailVerification.node.js",
+            "dist/nodes/TexAuEmailVerificationInquiry/TexAuEmailVerificationInquiry.node.js",
+            "dist/nodes/TexAuWebMetaTags/TexAuWebMetaTags.node.js",
+            "dist/nodes/TexAuWebJsonLd/TexAuWebJsonLd.node.js",
+            "dist/nodes/TexAuWebPixels/TexAuWebPixels.node.js",
+            "dist/nodes/TexAuWebScrape/TexAuWebScrape.node.js",
+            "dist/nodes/TexAuWebSocialLinks/TexAuWebSocialLinks.node.js",
+            "dist/nodes/TexAuWebTechStack/TexAuWebTechStack.node.js",
+            "dist/nodes/TexAuWebEmails/TexAuWebEmails.node.js",
+            "dist/nodes/TexAuWebSitemap/TexAuWebSitemap.node.js",
+            "dist/nodes/TexAuWebsiteIntelligence/TexAuWebsiteIntelligence.node.js",
+            "dist/nodes/TexAuDirectoryYellowpages/TexAuDirectoryYellowpages.node.js",
+            "dist/nodes/TexAuYouTubeSearch/TexAuYouTubeSearch.node.js",
+            "dist/nodes/TexAuYouTubeVideo/TexAuYouTubeVideo.node.js",
+            "dist/nodes/TexAuYouTubeChannel/TexAuYouTubeChannel.node.js",
+            "dist/nodes/TexAuYouTubeChannelVideos/TexAuYouTubeChannelVideos.node.js",
+            "dist/nodes/TexAuSlackChannelMembers/TexAuSlackChannelMembers.node.js"
+        ]
+    },
+    "devDependencies": {
+        "@n8n/node-cli": "*",
+        "eslint": "9.39.4",
+        "prettier": "3.8.3",
+        "release-it": "20.0.1",
+        "typescript": "5.9.3"
+    },
+    "peerDependencies": {
+        "n8n-workflow": "*"
+    }
 }
